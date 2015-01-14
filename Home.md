@@ -1,2 +1,1 @@
-Welcome to the Wiki wiki!
-#header 1
+Welcome to the OpenBBox wiki!
