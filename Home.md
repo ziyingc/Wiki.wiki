@@ -14,8 +14,7 @@ Below is the schematic of system architecture.
 
 ### Repository Structure
 
-### Hardware Architecture
+### [Hardware Architecture](https://github.com/ziyingc/Wiki/wiki/Hardware-Architecture)
 
-### User Manual
-
+### Behavior Protocol Implementation
 
