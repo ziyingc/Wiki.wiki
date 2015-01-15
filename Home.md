@@ -6,7 +6,10 @@ Program Structure
 
 Repository Structure
 
-Hardware
+Hardware Architecture
 
 User Manual
+
+
+
 
