@@ -14,7 +14,8 @@ Below is the schematic of system architecture.
 
 ### Repository Structure
 
+### [Behavior Task Script](https://github.com/ziyingc/Wiki/wiki/Behavior-Task-Script)
+
 ### [Hardware Architecture](https://github.com/ziyingc/Wiki/wiki/Hardware-Architecture)
 
-### Behavior Protocol Implementation
-
+### [Behavior Training Protocol Implementation](https://github.com/ziyingc/Wiki/wiki/Behavior-Training-Protocol-Implementation)
