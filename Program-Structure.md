@@ -5,5 +5,5 @@ with graphic user interface runs on Linux, capable of dynamically discovering Op
 ### OpenBBoxManager
 ### OpenBBoxNode
 
-Schematic of connection establishment between Manager and Nodes
-![](https://raw.githubusercontent.com/ziyingc/Wiki/master/wiki_resource/Discover.png)
+**Schematic of connection establishment between Manager and Nodes**
+[[/images/Discover.png]]
