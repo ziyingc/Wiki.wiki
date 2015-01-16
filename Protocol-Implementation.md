@@ -60,11 +60,4 @@ linear rewards-time curves for lever-pressing task with lever and reward well on
 In Figure (d), we can see approximately linear rewards-time curves for 2-alternative-lever-pressing
 task.
 
-**(a)**
-[[/images/f3amouth.png]]
-**(b)**
-[[/images/f3b1lever.png]]
-**(c)**
-[[/images/f3c1leveropposite.png]]
-**(d)**
-[[/images/f3d2lever.png]]
+[[/images/phase3plots.png]]
