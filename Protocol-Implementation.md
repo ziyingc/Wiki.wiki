@@ -40,30 +40,31 @@ the last stage.
 Adding one more lever shows that behavior task
 with more complexity, can be operated in this experimental set-up.
 
-## Box Configuration
-![](https://raw.githubusercontent.com/ziyingc/Wiki/master/wiki_resource/phase3configs.png)
+**Box Configuration**
+
+[[/images/phase3configs.png]]
 
 **Four box configurations in Phase 3 of training protocal for lever pressing: (from left to right) Mouth-detector-conditioned response, Lever-conditioned response with lever and reward on back panel, Lever-conditioned response with lever and reward on back and front panels, and Two-lever-conditioned response.**
 
 ## Behavior Event-Time Curve
 Rewards-time curves in Figures below show the learning progress in Phase 3 for rat, named Luigi.
-The two curves in Figure a depict two time-adjacent training sessions for mouth-detector-
+The two curves in Figure (a) depict two time-adjacent training sessions for mouth-detector-
 conditioned response and the earlier session has prominent slope increase (rate of reward event),
 which means the acquisition of triggering mouth-detector for reward.
-The curves in Figure b represents three time-adjacent training sessions for lever-pressing
+The curves in Figure (b) represents three time-adjacent training sessions for lever-pressing
 conditioned response. We can see that there are only scarce reward events in two earlier
 sessions and the later one has prominent reward-event-rate increase and shows that rat learned
 to press lever for milk reward.
-The next two stages have similar lever pressing tasks. In Figure c, we can see approximate
+The next two stages have similar lever pressing tasks. In Figure (c), we can see approximate
 linear rewards-time curves for lever-pressing task with lever and reward well on opposite panels.
-In Figure d, we can see approximately linear rewards-time curves for 2-alternative-lever-pressing
+In Figure (d), we can see approximately linear rewards-time curves for 2-alternative-lever-pressing
 task.
 
-![](https://raw.githubusercontent.com/ziyingc/Wiki/master/wiki_resource/f3amouth.png)
-**a**
-![](https://raw.githubusercontent.com/ziyingc/Wiki/master/wiki_resource/f3b1lever.png)
-**b**
-![](https://raw.githubusercontent.com/ziyingc/Wiki/master/wiki_resource/f3c1leveropposite.png)
-**c**
-![](https://raw.githubusercontent.com/ziyingc/Wiki/master/wiki_resource/f3d2lever.png)
-**d**
+**(a)**
+[[/images/f3amouth.png]]
+**(b)**
+[[/images/f3b1lever.png]]
+**(c)**
+[[/images/f3c1leveropposite.png]]
+**(d)**
+[[/images/f3d2lever.png]]
