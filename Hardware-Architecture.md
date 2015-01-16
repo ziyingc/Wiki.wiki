@@ -1,4 +1,8 @@
 ## I/O Shield
+**PCB with BeagleBone Black plugged in**
+
+[[/images/IOshield.jpg]]
+
 ## Operant Conditioning Behavior Box
 Operant conditioning components, including retractable levers, photobeam sensors, motor
 pumps and indicator light, are commercial products.
@@ -11,4 +15,3 @@ congurations of the back panel of a box is illustrated in behavior task section
 **Behavior Box Front and Back Panel and Operant Conditional Components**
 
 [[/images/Box.png]]
-
