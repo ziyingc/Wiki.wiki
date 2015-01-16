@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**[[Program-Structure]]**
+**[[Program Structure]]**
 
 **[[Hardware Architecture]]**
 
