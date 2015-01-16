@@ -2,7 +2,7 @@
 
 **[[Program-Structure]]**
 
-**[[Hardward-Architecture]]**
+**[[Hardware Architecture]]**
 
 **Behavior Protocol**
 * [[Task-Script]]
